@@ -19863,5 +19863,59 @@
     "found_at": "2026-11-29T00:30:00Z",
     "status": "rejected",
     "reject_reason": "משך 8 שניות - מתחת לסף המינימלי (10 שניות); גם הכרזת אירוע/דובר-מפתח, תבנית שנדחית באופן עקבי מעמוד זה."
+  },
+  {
+    "video_id": "7710356289729072414",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7710356289729072414",
+    "found_at": "2026-11-30T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן על בניית PVC hoop houses - מבנה גינון חיצוני, מנוגד לכלל 'ללא גינון ירקות/חוץ' של Planty."
+  },
+  {
+    "video_id": "7713698116586736916",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7713698116586736916",
+    "found_at": "2026-11-30T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ילדה רוקדת/מופיעה מול קהל - זהה לז'אנר 'ריקוד/הופעה מול קהל' שכבר אושר פעם אחת בעבר מאותו עמוד, כפילות."
+  },
+  {
+    "video_id": "7713643014345805076",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7713643014345805076",
+    "found_at": "2026-11-30T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ילד מחזיק צלחת מול שולחן עם אבטיח ובננות - זהה לז'אנר 'חלוקת פירות (אבטיח+בננה)' שכבר אושר פעם אחת בעבר מאותו עמוד, כפילות."
+  },
+  {
+    "video_id": "7713519048255950100",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7713519048255950100",
+    "found_at": "2026-11-30T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ילדה מחזיקה צלחת מול שולחן עם אבטיח ובננות - זהה לז'אנר 'חלוקת פירות (אבטיח+בננה)' שכבר אושר פעם אחת בעבר מאותו עמוד, כפילות."
+  },
+  {
+    "video_id": "7713454278563597589",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7713454278563597589",
+    "found_at": "2026-11-30T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ילד רוקד/מופיע מול קהל - זהה לז'אנר 'ריקוד/הופעה מול קהל' שכבר אושר פעם אחת בעבר מאותו עמוד, כפילות."
+  },
+  {
+    "video_id": "7713636406026931486",
+    "asset": "acf",
+    "source_page": "pg_030",
+    "source_url": "https://www.tiktok.com/@childfundinternational/video/7713636406026931486",
+    "found_at": "2026-11-30T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את אינדונזיה ('Banyumas, Indonesia') - הקשר גיאוגרפי מפורש שאינו אפריקה, בהתאם לתקדים קבוע (גואטמלה, נפאל, קולומביה)."
   }
 ]
