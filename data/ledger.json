@@ -19917,5 +19917,105 @@
     "found_at": "2026-11-30T00:30:00Z",
     "status": "rejected",
     "reject_reason": "מזהה מפורשות את אינדונזיה ('Banyumas, Indonesia') - הקשר גיאוגרפי מפורש שאינו אפריקה, בהתאם לתקדים קבוע (גואטמלה, נפאל, קולומביה)."
+  },
+  {
+    "video_id": "7714002724966190366",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7714002724966190366",
+    "found_at": "2026-12-01T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 215 שניות — מעל הסף המקסימלי (180 שניות); גם תוכן גינון חוץ כללי (תכנון גינה), לא צמחי בית/זיהוי/הצלה."
+  },
+  {
+    "video_id": "7713979791992442143",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7713979791992442143",
+    "found_at": "2026-12-01T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ כללי (פינת גינה חשוכה, פרחים פורחים) — לא צמחי בית/זיהוי/הצלה, מחוץ לבריף."
+  },
+  {
+    "video_id": "7713949130124512543",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7713949130124512543",
+    "found_at": "2026-12-01T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ כללי (גינה עם פריחה כל חודש) — לא צמחי בית/זיהוי/הצלה, מחוץ לבריף."
+  },
+  {
+    "video_id": "7710413927997345054",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7710413927997345054",
+    "found_at": "2026-12-01T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ/קציר - ימי גינה וקציר, מנוגד לכלל 'ללא גינון ירקות/חוץ' של Planty."
+  },
+  {
+    "video_id": "7714012516208135444",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7714012516208135444",
+    "found_at": "2026-12-01T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת אורז ותבשיל ליד מבנה לבנים אדומות - זהה לז'אנר 'הגשת אורז ותבשיל' שכבר אושר פעם אחת בעבר מאותו עמוד, כפילות."
+  },
+  {
+    "video_id": "7713904162429340949",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7713904162429340949",
+    "found_at": "2026-12-01T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "כותרת מורכבת מהאשטאגים בלבד ('#feeding #children #hunger #africa #Love') - נחשב ספאם לפי הבריף."
+  },
+  {
+    "video_id": "7713837061077290292",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7713837061077290292",
+    "found_at": "2026-12-01T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ילדה מקבלת בננות וביצים משולחן עם תור ילדים ברקע - זהה לז'אנר 'חלוקת פירות/מזון' שכבר אושר פעם אחת בעבר מאותו עמוד, כפילות."
+  },
+  {
+    "video_id": "7714004512360467732",
+    "asset": "acf",
+    "source_page": "pg_023",
+    "source_url": "https://www.tiktok.com/@godsplan.orphanagecentre/video/7714004512360467732",
+    "found_at": "2026-12-01T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קובץ ללא זרם וידאo - פוסט תמונה/סליידשואו (audio-only download)."
+  },
+  {
+    "video_id": "7713997218969079053",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7713997218969079053",
+    "found_at": "2026-12-01T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "סרטון הסברתי מופק וממותג ('Three things you need to know about compassion') - תוכן ארגוני, לא תיעוד שטח."
+  },
+  {
+    "video_id": "7713964208852864270",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7713964208852864270",
+    "found_at": "2026-12-01T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן אדבוקסי/הסברתי על בינה מלאכותית והשפעתה על ילדים - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7714022321576578325",
+    "asset": "acf",
+    "source_page": "pg_023",
+    "source_url": "https://www.tiktok.com/@godsplan.orphanagecentre/video/7714022321576578325",
+    "found_at": "2026-12-01T00:30:00Z",
+    "status": "pending_review",
+    "output_asset": "",
+    "caption": "Meet Aisha, Shabibah, and Lukeiyah — three sisters at our feeding center who light up every room with music. 🎶\n\nThanks to supporters like you, these girls get three hot meals a day, clean water, and a safe place to learn and grow. Every voice matters, and every child deserves the chance to be heard.\n\n$1 a day can change a child's life.\n\nhttps://ac-fund.org/\n\n#AfricanChildrenFund #ACF #EndChildHunger #FeedAChild #CleanWater #HotMeals #ChildSponsorship #CharityTikTok #NonprofitTikTok #MakeADifference #GivingBack #Africa #DonateToday\n\n📌 ילדות שרות/מופיעות בשמחה מול המצלמה, pg_023 (godsplan.orphanagecentre) - תוכן מכבד ולא רחמים, ללא בקשת תרומה בכותרת. סרטון שלם (37 שניות), שמיש כולו."
   }
 ]
