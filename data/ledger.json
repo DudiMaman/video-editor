@@ -20180,5 +20180,158 @@
     "found_at": "2026-12-02T00:30:00Z",
     "status": "rejected",
     "reject_reason": "תוכן ממותג/מיתוגי (צבע 'No Kid Hungry' ו-#pantone) - לא תיעוד שטח, הקשר ארה\"ב מקומי."
+  },
+  {
+    "video_id": "7714745035740187934",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7714745035740187934",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 212 שניות — מעל הסף המקסימלי (180 שניות); גם תוכן גינון חוץ (עציץ בפטיו)."
+  },
+  {
+    "video_id": "7714722006750465311",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7714722006750465311",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ כללי (ציוד להתחלת גינה) — לא צמחי בית/זיהוי/הצלה, מחוץ לבריף."
+  },
+  {
+    "video_id": "7714691065726487821",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7714691065726487821",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ כללי (זיהוי עשבים שוטים בגינה) — לא צמחי בית/זיהוי/הצלה, מחוץ לבריף."
+  },
+  {
+    "video_id": "7714839362927693069",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7714839362927693069",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ (שושנת גינה, שיתוף פעולה עם Jackson & Perkins) - לא צמחי בית, מחוץ לבריף."
+  },
+  {
+    "video_id": "7714794853254712597",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7714794853254712597",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "כותרת מורכבת מהאשטאגים בלבד ('#feeding #children #hunger #africa #Love') - נחשב ספאם לפי הבריף."
+  },
+  {
+    "video_id": "7714718498856914197",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7714718498856914197",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "כותרת זהה לתבנית דתית שנדחתה כבר מספר פעמים בעבר ('We trust God with what we cannot control...')."
+  },
+  {
+    "video_id": "7714644331520445717",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7714644331520445717",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה ('Tap the link...') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7714570556351270164",
+    "asset": "acf",
+    "source_page": "pg_022",
+    "source_url": "https://www.tiktok.com/@raisechidrenshomeuganda/video/7714570556351270164",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קובץ ללא זרם וידאו - פוסט תמונה/סליידשואו (הורדה כ-mp3 בלבד)."
+  },
+  {
+    "video_id": "7714717943715663125",
+    "asset": "acf",
+    "source_page": "pg_023",
+    "source_url": "https://www.tiktok.com/@godsplan.orphanagecentre/video/7714717943715663125",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה ('Support our children. Donation link in bio') - לא תיעוד שטח נקי."
+  },
+  {
+    "video_id": "7714716280141499668",
+    "asset": "acf",
+    "source_page": "pg_023",
+    "source_url": "https://www.tiktok.com/@godsplan.orphanagecentre/video/7714716280141499668",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה ('Support our children. Donation link in bio') - זהה לתיאור של 7714717943715663125, כפילות."
+  },
+  {
+    "video_id": "7714829892281535757",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7714829892281535757",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קמפיין מתנות חג המולד עם קריאה מפורשת לתרומה/רכישה (https://bit.ly/...) - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7714559733641858335",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7714559733641858335",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך חסר (None); גם תוכן אסון מזג אוויר בדרום קליפורניה - הקשר מקומי בארה\"ב, מנוגד לבריף."
+  },
+  {
+    "video_id": "7714706029711314190",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7714706029711314190",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 5 שניות — מתחת לסף המינימלי (10 שניות); גם תוכן אדבוקסי ('calling on...')."
+  },
+  {
+    "video_id": "7714734000568356129",
+    "asset": "acf",
+    "source_page": "pg_036",
+    "source_url": "https://www.tiktok.com/@worldfoodprogramme/video/7714734000568356129",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "דוח סטטיסטי/אדבוקסי על חוסר ביטחון תזונתי (19.2 מיליון איש) - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7714837759495572766",
+    "asset": "acf",
+    "source_page": "pg_039",
+    "source_url": "https://www.tiktok.com/@nokidhungry/video/7714837759495572766",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קובץ ללא זרם וידאו - פוסט תמונה/סליידשואו (הורדה כ-mp3 בלבד)."
+  },
+  {
+    "video_id": "7714806038947515661",
+    "asset": "acf",
+    "source_page": "pg_039",
+    "source_url": "https://www.tiktok.com/@nokidhungry/video/7714806038947515661",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "סיפור אב יחיד בארה\"ב (Da'Jion Lymore) - הקשר מקומי בארה\"ב, מנוגד לבריף."
+  },
+  {
+    "video_id": "7714719944864189709",
+    "asset": "acf",
+    "source_page": "pg_039",
+    "source_url": "https://www.tiktok.com/@nokidhungry/video/7714719944864189709",
+    "found_at": "2026-12-03T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן על תוכנית SNAP האמריקאית - מדיניות ממשלתית מקומית בארה\"ב, מנוגד לבריף."
   }
 ]
