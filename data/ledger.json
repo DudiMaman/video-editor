@@ -20333,5 +20333,149 @@
     "found_at": "2026-12-03T00:30:00Z",
     "status": "rejected",
     "reject_reason": "תוכן על תוכנית SNAP האמריקאית - מדיניות ממשלתית מקומית בארה\"ב, מנוגד לבריף."
+  },
+  {
+    "video_id": "7715116104598768927",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7715116104598768927",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ כללי (גינה בסגנון יפני) — לא צמחי בית/זיהוי/הצלה, מחוץ לבריף."
+  },
+  {
+    "video_id": "7715093197210324254",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7715093197210324254",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קובץ ללא זרם וידאו - פוסט תמונה/סליידשואו (הורדה כ-m4a בלבד)."
+  },
+  {
+    "video_id": "7715062689046793503",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7715062689046793503",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קובץ ללא זרם וידאו - פוסט תמונה/סליידשואו (הורדה כ-m4a בלבד)."
+  },
+  {
+    "video_id": "7715213091612478750",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7715213091612478750",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן על hoop house - מבנה גינון חוץ, מנוגד לכלל 'ללא גינון ירקות/חוץ' של Planty."
+  },
+  {
+    "video_id": "7715132496597257493",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7715132496597257493",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ילדה בתנוחת תפילה מעל צלחת אורז ושעועית - זהה לז'אנר 'תנוחת תפילה מעל אוכל' שכבר אושר פעם אחת בעבר מאותו עמוד, כפילות."
+  },
+  {
+    "video_id": "7715060838612225300",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7715060838612225300",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת חלב ולחם (מנדאזי) - זהה לז'אנר 'הגשת חלב+לחם+בננה' שכבר אושר פעם אחת בעבר מאותו עמוד, כפילות."
+  },
+  {
+    "video_id": "7715004329089977601",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7715004329089977601",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 7 שניות — מתחת לסף המינימלי (10 שניות)."
+  },
+  {
+    "video_id": "7714935912261520661",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7714935912261520661",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ילד רוקד/מופיע מול קהל ליד מבנה לבנים אדומות - זהה לז'אנר 'ריקוד/הופעה מול קהל' שכבר אושר פעם אחת בעבר מאותו עמוד, כפילות."
+  },
+  {
+    "video_id": "7715169619077549332",
+    "asset": "acf",
+    "source_page": "pg_023",
+    "source_url": "https://www.tiktok.com/@godsplan.orphanagecentre/video/7715169619077549332",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "כותרת מורכבת מהאשטאגים בלבד ('#bible #uschristian #support') - נחשב ספאם לפי הבריף."
+  },
+  {
+    "video_id": "7715160707548974343",
+    "asset": "acf",
+    "source_page": "pg_027",
+    "source_url": "https://www.tiktok.com/@holy_hope_ministr/video/7715160707548974343",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 252 שניות — מעל הסף המקסימלי (180 שניות); גם תוכן המבוסס על engagement-bait (תגובה/עוקב) ולא תיעוד שטח."
+  },
+  {
+    "video_id": "7715212645015604493",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7715212645015604493",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן על סערות בדרום קליפורניה - הקשר מקומי בארה\"ב, מנוגד לבריף."
+  },
+  {
+    "video_id": "7715195500873501966",
+    "asset": "acf",
+    "source_page": "pg_032",
+    "source_url": "https://www.tiktok.com/@savethechildrenus/video/7715195500873501966",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את נפאל ('floods swept through Nepal') - הקשר גיאוגרפי מפורש שאינו אפריקה, בהתאם לתקדים קבוע."
+  },
+  {
+    "video_id": "7715124784635415821",
+    "asset": "acf",
+    "source_page": "pg_032",
+    "source_url": "https://www.tiktok.com/@savethechildrenus/video/7715124784635415821",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן סיכום שנתי ארגוני ('2026 Wrapped') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7715066499890760993",
+    "asset": "acf",
+    "source_page": "pg_033",
+    "source_url": "https://www.tiktok.com/@savechildrenuk/video/7715066499890760993",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן סיכום שנתי ארגוני ('What was on your Wrapped?') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7715137832251100418",
+    "asset": "acf",
+    "source_page": "pg_037",
+    "source_url": "https://www.tiktok.com/@actionagainsthungeruk/video/7715137832251100418",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קובץ ללא זרם וידאו - פוסט תמונה/סליידשואו (הורדה כ-m4a בלבד)."
+  },
+  {
+    "video_id": "7715006092232772903",
+    "asset": "acf",
+    "source_page": "pg_043",
+    "source_url": "https://www.tiktok.com/@plan.international/video/7715006092232772903",
+    "found_at": "2026-12-04T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך חסר (None); גם תוכן סטטיסטי/אדבוקסי על נכות (1 מתוך 6 אנשים בעולם) - לא תיעוד שטח."
   }
 ]
