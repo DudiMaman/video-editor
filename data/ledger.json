@@ -20477,5 +20477,131 @@
     "found_at": "2026-12-04T00:30:00Z",
     "status": "rejected",
     "reject_reason": "משך חסר (None); גם תוכן סטטיסטי/אדבוקסי על נכות (1 מתוך 6 אנשים בעולם) - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7715487087285357855",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7715487087285357855",
+    "found_at": "2026-12-05T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ (עצי פרי על גדר) — לא צמחי בית/זיהוי/הצלה, מחוץ לבריף."
+  },
+  {
+    "video_id": "7715465781085015326",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7715465781085015326",
+    "found_at": "2026-12-05T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 262 שניות — מעל הסף המקסימלי (180 שניות)."
+  },
+  {
+    "video_id": "7715433704771931422",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7715433704771931422",
+    "found_at": "2026-12-05T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 222 שניות — מעל הסף המקסימלי (180 שניות); גם תוכן גינון חוץ (עצי פרי)."
+  },
+  {
+    "video_id": "7715591567687388447",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7715591567687388447",
+    "found_at": "2026-12-05T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "המשך של סדרת שיתוף הפעולה עם Jackson & Perkins (livestream מתנות חג) - תוכן גינון חוץ, מנוגד לבריף."
+  },
+  {
+    "video_id": "7715510253940526357",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7715510253940526357",
+    "found_at": "2026-12-05T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת מנגו ואורז לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר 'חלוקת פירות/מזון' שכבר אושר פעם אחת בעבר מאותו עמוד, כפילות."
+  },
+  {
+    "video_id": "7715457034170273025",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7715457034170273025",
+    "found_at": "2026-12-05T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת חלב ובננות ולחם - זהה לז'אנר 'הגשת חלב+לחם+בננה' שכבר אושר פעם אחת בעבר מאותו עמוד, כפילות."
+  },
+  {
+    "video_id": "7715386704575663381",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7715386704575663381",
+    "found_at": "2026-12-05T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה ('Link in bio to support') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7715521774183648525",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7715521774183648525",
+    "found_at": "2026-12-05T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "סדרת 'Our Sponsorship Story' (חלק 3) - תוכן שיווקי לחסות/תרומה, לא תיעוד שטח נקי."
+  },
+  {
+    "video_id": "7715506291195645198",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7715506291195645198",
+    "found_at": "2026-12-05T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "סדרת 'Our Sponsorship Story' (חלק 2) - תוכן שיווקי לחסות/תרומה, לא תיעוד שטח נקי."
+  },
+  {
+    "video_id": "7715488007351979278",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7715488007351979278",
+    "found_at": "2026-12-05T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "סדרת 'Our Sponsorship Story' (חלק 1) - תוכן שיווקי לחסות/תרומה, לא תיעוד שטח נקי."
+  },
+  {
+    "video_id": "7715597961190821133",
+    "asset": "acf",
+    "source_page": "pg_032",
+    "source_url": "https://www.tiktok.com/@savethechildrenus/video/7715597961190821133",
+    "found_at": "2026-12-05T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה ('Tap the link in our bio to donate') - לא תיעוד שטח נקי."
+  },
+  {
+    "video_id": "7715408520488717591",
+    "asset": "acf",
+    "source_page": "pg_033",
+    "source_url": "https://www.tiktok.com/@savechildrenuk/video/7715408520488717591",
+    "found_at": "2026-12-05T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את עזה ('storm is battering Gaza') - אזור קונפליקט שנדחה באופן עקבי."
+  },
+  {
+    "video_id": "7715463887746829599",
+    "asset": "acf",
+    "source_page": "pg_039",
+    "source_url": "https://www.tiktok.com/@nokidhungry/video/7715463887746829599",
+    "found_at": "2026-12-05T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן על תוכנית SNAP האמריקאית - מדיניות ממשלתית מקומית בארה\"ב, מנוגד לבריף."
+  },
+  {
+    "video_id": "7715360258117340449",
+    "asset": "acf",
+    "source_page": "pg_043",
+    "source_url": "https://www.tiktok.com/@plan.international/video/7715360258117340449",
+    "found_at": "2026-12-05T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את נפאל ('flash floods tore through northern Nepal') - הקשר גיאוגרפי מפורש שאינו אפריקה, בהתאם לתקדים קבוע."
   }
 ]
