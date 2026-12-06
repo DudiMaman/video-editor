@@ -20603,5 +20603,78 @@
     "found_at": "2026-12-05T00:30:00Z",
     "status": "rejected",
     "reject_reason": "מזהה מפורשות את נפאל ('flash floods tore through northern Nepal') - הקשר גיאוגרפי מפורש שאינו אפריקה, בהתאם לתקדים קבוע."
+  },
+  {
+    "video_id": "7715586680756915486",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7715586680756915486",
+    "found_at": "2026-12-06T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן על גידול פלפלים ועגבניות בחורף - גינון ירקות, מנוגד לכלל 'ללא גינון ירקות/חוץ' של Planty."
+  },
+  {
+    "video_id": "7715881653507345685",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7715881653507345685",
+    "found_at": "2026-12-06T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת מנגו ואורז לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר 'חלוקת פירות/מזון' שכבר אושר פעם אחת בעבר מאותו עמוד, כפילות."
+  },
+  {
+    "video_id": "7715733129234861332",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7715733129234861332",
+    "found_at": "2026-12-06T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ילד יושב לבד ואוכל לחם/מנדאזי עם חלב - זהה לז'אנר 'ילד אוכל לבד' שכבר אושר פעם אחת בעבר מאותו עמוד, כפילות."
+  },
+  {
+    "video_id": "7715877608503659789",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7715877608503659789",
+    "found_at": "2026-12-06T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ברכת חג מולד ארגונית ('Merry Christmas from Compassion International') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7715942913473088781",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7715942913473088781",
+    "found_at": "2026-12-06T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "הסבר/אדבוקסי על תופעת אל ניניו (El Niño) - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7715937682819583246",
+    "asset": "acf",
+    "source_page": "pg_032",
+    "source_url": "https://www.tiktok.com/@savethechildrenus/video/7715937682819583246",
+    "found_at": "2026-12-06T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה ('Your donation to Save...') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7715865768159743245",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7715865768159743245",
+    "found_at": "2026-12-06T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן אדבוקסי - ילד כפעיל זכויות ('advocate for children's rights'), לא תיעוד שטח של סיוע ישיר."
+  },
+  {
+    "video_id": "7715677378927791380",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7715677378927791380",
+    "found_at": "2026-12-06T00:30:00Z",
+    "status": "pending_review",
+    "output_asset": "",
+    "caption": "This is what joy looks like at our feeding center — kids turning everyday materials into costumes and dancing like nobody's watching! 🎉\n\nThanks to supporters like you, children here get three hot meals a day, clean water, and a safe place to just be kids. A full belly means room to laugh, play and dream.\n\n$1 a day can change a child's life.\n\nhttps://ac-fund.org/\n\n#AfricanChildrenFund #ACF #EndChildHunger #FeedAChild #CleanWater #HotMeals #ChildSponsorship #CharityTikTok #NonprofitTikTok #MakeADifference #GivingBack #Africa #DonateToday\n\n📌 ילד במופע ריקוד קומי בתלבושת מאולתרת (דלי ירוק על הראש + ירקות סביב המותניים) מול קיר לבנים, pg_021 (gods__love_ministries) - ז'אנר חדש (שונה מ'ריקוד מול קהל' שכבר אושר), מכבד ומשעשע, ילד משחק ונהנה, ללא בקשת תרומה בכותרת. סרטון שלם (14 שניות), שמיש כולו."
   }
 ]
