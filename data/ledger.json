@@ -20758,5 +20758,140 @@
     "found_at": "2026-12-07T00:30:00Z",
     "status": "rejected",
     "reject_reason": "סרטון מתכון/הסברתי מופק ('Follow the recipe below') עם מתכון מלא בכותרת, בדומה לסדרות 'Recipe of the Week' שנדחו בעבר; גם קמפיין תרומה מותאם ('31 Days of Holiday Hope... will be MATCHED')."
+  },
+  {
+    "video_id": "7716600534253194527",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7716600534253194527",
+    "found_at": "2026-12-08T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 193 שניות — מעל הסף המקסימלי (180 שניות); גם תוכן גינון חוץ (עץ לגינה)."
+  },
+  {
+    "video_id": "7716577593331436830",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7716577593331436830",
+    "found_at": "2026-12-08T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ כללי (שיחים לגידור מפני סערות) — לא צמחי בית/זיהוי/הצלה, מחוץ לבריף."
+  },
+  {
+    "video_id": "7716547139307834655",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7716547139307834655",
+    "found_at": "2026-12-08T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 194 שניות — מעל הסף המקסימלי (180 שניות); גם תוכן גינון חוץ (דשא/גדרות)."
+  },
+  {
+    "video_id": "7716679839805132063",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7716679839805132063",
+    "found_at": "2026-12-08T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן ממותג/שיווקי בשיתוף פעולה עם @jacksonandperkinsgifts (unboxing של מתנת אמרילס) - המשך סדרת שיתוף הפעולה שנדחתה בעבר, לא תוכן אורגני."
+  },
+  {
+    "video_id": "7716608750957628693",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7716608750957628693",
+    "found_at": "2026-12-08T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "חלוקת אבטיח ובננות לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר 'חלוקת פירות' שכבר אושר פעם אחת בעבר, כפילות."
+  },
+  {
+    "video_id": "7716506523098156309",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7716506523098156309",
+    "found_at": "2026-12-08T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "חלוקת אבטיח ובננות לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר 'חלוקת פירות' שכבר אושר פעם אחת בעבר, כפילות."
+  },
+  {
+    "video_id": "7716463153516694805",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7716463153516694805",
+    "found_at": "2026-12-08T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ילדה יושבת לבד ואוכלת אורז ושעועית - זהה לז'אנר 'ילד אוכל לבד' שכבר אושר פעם אחת בעבר, כפילות."
+  },
+  {
+    "video_id": "7715828233664498996",
+    "asset": "acf",
+    "source_page": "pg_023",
+    "source_url": "https://www.tiktok.com/@godsplan.orphanagecentre/video/7715828233664498996",
+    "found_at": "2026-12-08T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "כשל חילוץ קבוע של yt-dlp ('No video formats found') בשלושה ניסיונות רצופים (6/12, 7/12, 8/12) - הסרטון כנראה לא זמין עוד במקור."
+  },
+  {
+    "video_id": "7716514923836099854",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7716514923836099854",
+    "found_at": "2026-12-08T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ציון 80 שנה ל-UNICEF ('As UNICEF turns 80') - תוכן ציון-דרך ארגוני, גם קריאה אדבוקסית למנהיגים."
+  },
+  {
+    "video_id": "7716482167949298983",
+    "asset": "acf",
+    "source_page": "pg_036",
+    "source_url": "https://www.tiktok.com/@worldfoodprogramme/video/7716482167949298983",
+    "found_at": "2026-12-08T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן ממוקד-איש צוות (צלם/מספר סיפורים של WFP משתף חוויות אישיות) - אין ילדים במוקד, לא עומד בדרישת המיקוד-בילדים."
+  },
+  {
+    "video_id": "7716668386641595651",
+    "asset": "acf",
+    "source_page": "pg_037",
+    "source_url": "https://www.tiktok.com/@actionagainsthungeruk/video/7716668386641595651",
+    "found_at": "2026-12-08T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את עזה ('1.4 million people in Gaza') - אזור קונפליקט שנדחה באופן עקבי."
+  },
+  {
+    "video_id": "7716543931483196679",
+    "asset": "acf",
+    "source_page": "pg_040",
+    "source_url": "https://www.tiktok.com/@sos_cv_botswana/video/7716543931483196679",
+    "found_at": "2026-12-08T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "הכרזת אירוע/כרטיסים ('40th Anniversary Family Fun Day... Check our price list') - תבנית שנדחית באופן עקבי מעמוד זה."
+  },
+  {
+    "video_id": "7716510176324422919",
+    "asset": "acf",
+    "source_page": "pg_040",
+    "source_url": "https://www.tiktok.com/@sos_cv_botswana/video/7716510176324422919",
+    "found_at": "2026-12-08T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "הודעת תודה ארגונית לתורמים/שותפים ('To our valued Sponsors...Thank you!') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7716500778134850824",
+    "asset": "acf",
+    "source_page": "pg_040",
+    "source_url": "https://www.tiktok.com/@sos_cv_botswana/video/7716500778134850824",
+    "found_at": "2026-12-08T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן אירוע/גאלה ('In Partnership with Bambi-elle Creations') - תבנית שנדחית באופן עקבי מעמוד זה."
+  },
+  {
+    "video_id": "7715700028253162785",
+    "asset": "acf",
+    "source_page": "pg_043",
+    "source_url": "https://www.tiktok.com/@plan.international/video/7715700028253162785",
+    "found_at": "2026-12-08T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "כשל חילוץ קבוע של yt-dlp ('No video formats found') בשלושה ניסיונות רצופים (6/12, 7/12, 8/12) - הסרטון כנראה לא זמין עוד במקור."
   }
 ]
