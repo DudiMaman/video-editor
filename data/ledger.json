@@ -20893,5 +20893,167 @@
     "found_at": "2026-12-08T00:30:00Z",
     "status": "rejected",
     "reject_reason": "כשל חילוץ קבוע של yt-dlp ('No video formats found') בשלושה ניסיונות רצופים (6/12, 7/12, 8/12) - הסרטון כנראה לא זמין עוד במקור."
+  },
+  {
+    "video_id": "7716857635378629910",
+    "asset": "sample",
+    "source_page": "pg_004",
+    "source_url": "https://www.tiktok.com/@planta_app/video/7716857635378629910",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "פנים של אדם (אישה) בפוקוס לאורך כל הסרטון בזמן הסבר - פוסל לפי כלל sample."
+  },
+  {
+    "video_id": "7716971683210644767",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7716971683210644767",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ כללי (העברת שיח במיקום) — לא צמחי בית/זיהוי/הצלה, מחוץ לבריף."
+  },
+  {
+    "video_id": "7716949305327766814",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7716949305327766814",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ כללי (עץ לגינה קטנה) — לא צמחי בית/זיהוי/הצלה, מחוץ לבריף."
+  },
+  {
+    "video_id": "7716917886022880542",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7716917886022880542",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ כללי (גיזום שיחים) — לא צמחי בית/זיהוי/הצלה, מחוץ לבריף."
+  },
+  {
+    "video_id": "7717074419444649246",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7717074419444649246",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ (שימוש חוזר בקופסאות לגינה) - מנוגד לכלל 'ללא גינון ירקות/חוץ' של Planty."
+  },
+  {
+    "video_id": "7716962837310082324",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7716962837310082324",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "חלוקת מנגו ואורז לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר 'חלוקת פירות/מזון' שכבר אושר פעם אחת בעבר, כפילות."
+  },
+  {
+    "video_id": "7716868824955424001",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7716868824955424001",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "כותרת זהה לתבנית דתית שנדחתה כבר מספר פעמים בעבר ('We trust God with what we cannot control...')."
+  },
+  {
+    "video_id": "7716807635508481300",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7716807635508481300",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת אורז ותבשיל לילדים ליד מבנה לבנים אדומות - זהה לז'אנר 'הגשת אורז ותבשיל' שכבר אושר פעם אחת בעבר, כפילות."
+  },
+  {
+    "video_id": "7716992010925772053",
+    "asset": "acf",
+    "source_page": "pg_022",
+    "source_url": "https://www.tiktok.com/@raisechidrenshomeuganda/video/7716992010925772053",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קבוצת ילדים עומדת ומביטה במצלמה ללא פעולה או הקשר (לא אוכלים/לומדים/משחקים) - אין זיקה ברורה לנושא הסיוע ההומניטרי."
+  },
+  {
+    "video_id": "7717008898586070293",
+    "asset": "acf",
+    "source_page": "pg_023",
+    "source_url": "https://www.tiktok.com/@godsplan.orphanagecentre/video/7717008898586070293",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה/שותפות ('Partner with us or support our work through the link in our bio') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7716854657267551509",
+    "asset": "acf",
+    "source_page": "pg_025",
+    "source_url": "https://www.tiktok.com/@baptistnaturekitchen2/video/7716854657267551509",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "אין ילדים נראים בפריים כלל (רק צוות מבוגר מכין כלי שתילה ל-'Corper's' - חברי שירות לאומי בוגרים) - אינו עומד בדרישת המיקוד-בילדים של ACF, תקדים קבוע לעמוד זה."
+  },
+  {
+    "video_id": "7717069451899768078",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7717069451899768078",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך חסר (None); גם המשך קמפיין מתנות חג המולד עם ידוענית (Melissa Joan Hart) שנדחה בעבר."
+  },
+  {
+    "video_id": "7716971393035930893",
+    "asset": "acf",
+    "source_page": "pg_030",
+    "source_url": "https://www.tiktok.com/@childfundinternational/video/7716971393035930893",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 6 שניות — מתחת לסף המינימלי (10 שניות); גם קריאה מפורשת לחסות ('Sponsor a child this holiday')."
+  },
+  {
+    "video_id": "7717087282896866574",
+    "asset": "acf",
+    "source_page": "pg_032",
+    "source_url": "https://www.tiktok.com/@savethechildrenus/video/7717087282896866574",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את עזה ('children like Omar in #Gaza'); גם קריאה מפורשת לתרומה ('Tap the link in our bio')."
+  },
+  {
+    "video_id": "7716981060524969229",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7716981060524969229",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את אוקראינה ('a day in the life of a child in Ukraine') - אזור קונפליקט שנדחה באופן עקבי."
+  },
+  {
+    "video_id": "7716793418474687757",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7716793418474687757",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את תימן ('impact of the conflict in Yemen') - אזור קונפליקט שנדחה באופן עקבי."
+  },
+  {
+    "video_id": "7717017928188644622",
+    "asset": "acf",
+    "source_page": "pg_039",
+    "source_url": "https://www.tiktok.com/@nokidhungry/video/7717017928188644622",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן אדבוקסי/מדיניות על 'Farm Bill' האמריקאי - מדיניות ממשלתית מקומית בארה\"ב, מנוגד לבריף."
+  },
+  {
+    "video_id": "7716901784672931079",
+    "asset": "acf",
+    "source_page": "pg_040",
+    "source_url": "https://www.tiktok.com/@sos_cv_botswana/video/7716901784672931079",
+    "found_at": "2026-12-09T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן אירוע/חגיגה ('Christmas Party in Francistown') עם עדות של בוגרת (כיום מבוגרת, 'Camp Manager') - תבנית אירוע/ציון-דרך שנדחית באופן עקבי מעמוד זה."
   }
 ]
