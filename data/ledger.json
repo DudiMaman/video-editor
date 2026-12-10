@@ -21055,5 +21055,105 @@
     "found_at": "2026-12-09T00:30:00Z",
     "status": "rejected",
     "reject_reason": "תוכן אירוע/חגיגה ('Christmas Party in Francistown') עם עדות של בוגרת (כיום מבוגרת, 'Camp Manager') - תבנית אירוע/ציון-דרך שנדחית באופן עקבי מעמוד זה."
+  },
+  {
+    "video_id": "7717321950766304525",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7717321950766304525",
+    "found_at": "2026-12-10T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 202 שניות — מעל הסף המקסימלי (180 שניות); גם תוכן גיזום עצי פרי בגינה חיצונית."
+  },
+  {
+    "video_id": "7717289052273233183",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7717289052273233183",
+    "found_at": "2026-12-10T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 182 שניות — מעל הסף המקסימלי (180 שניות)."
+  },
+  {
+    "video_id": "7717430175373331743",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7717430175373331743",
+    "found_at": "2026-12-10T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן ASMR של זריעת גינה (קליפות זרעים) - גינון חוץ, מנוגד לכלל 'ללא גינון ירקות/חוץ' של Planty."
+  },
+  {
+    "video_id": "7717256063585750293",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7717256063585750293",
+    "found_at": "2026-12-10T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת תפוחי אדמה/קסאווה ואורז לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר 'חלוקת מזון' שכבר אושר פעם אחת בעבר, כפילות."
+  },
+  {
+    "video_id": "7717157245636693268",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7717157245636693268",
+    "found_at": "2026-12-10T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ילדה (איירין) רוקדת מול קהל ילדים - זהה לז'אנר 'ריקוד/הופעה מול קהל' שכבר אושר פעם אחת בעבר, כפילות."
+  },
+  {
+    "video_id": "7717405462085389574",
+    "asset": "acf",
+    "source_page": "pg_023",
+    "source_url": "https://www.tiktok.com/@godsplan.orphanagecentre/video/7717405462085389574",
+    "found_at": "2026-12-10T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "חלוקת כוסות/צלחות לילדים יושבים - זהה לז'אנר 'חלוקת מזון/משקה' שכבר אושר, כפילות מושגית."
+  },
+  {
+    "video_id": "7717354488318774542",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7717354488318774542",
+    "found_at": "2026-12-10T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "סרטון הסברתי מופק וממותג של איש צוות Compassion על מנגנון חסות/מתנות יום הולדת לילד מחסה - תוכן שיווקי לתורמים, לא תיעוד שטח."
+  },
+  {
+    "video_id": "7717301102793854221",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7717301102793854221",
+    "found_at": "2026-12-10T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את הונדורס ('children in Honduras, growing up amid armed violence') - הקשר גיאוגרפי מפורש שאינו אפריקה, בהתאם לתקדים קבוע."
+  },
+  {
+    "video_id": "7717358074733792534",
+    "asset": "acf",
+    "source_page": "pg_037",
+    "source_url": "https://www.tiktok.com/@actionagainsthungeruk/video/7717358074733792534",
+    "found_at": "2026-12-10T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "אין ילדים נראים בפריים כלל - איש צוות מבוגר בלבד משתף דעה אישית על אוכל חג המולד, אינו עומד בדרישת המיקוד-בילדים של ACF."
+  },
+  {
+    "video_id": "7717332977553886477",
+    "asset": "acf",
+    "source_page": "pg_039",
+    "source_url": "https://www.tiktok.com/@nokidhungry/video/7717332977553886477",
+    "found_at": "2026-12-10T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן אדבוקסי/מדיניות על 'Farm Bill' האמריקאי - מדיניות ממשלתית מקומית בארה\"ב, מנוגד לבריף."
+  },
+  {
+    "video_id": "7717345670310448404",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7717345670310448404",
+    "found_at": "2026-12-10T00:30:00Z",
+    "status": "pending_review",
+    "output_asset": "",
+    "caption": "The joy on every face says it all — hundreds of children gathered for a hot meal today, and our team couldn't stop smiling either! 🙌❤️\n\nThanks to supporters like you, days like this happen again and again: three hot meals, clean water, and a community that shows up for its children.\n\n$1 a day can change a child's life.\n\nhttps://ac-fund.org/\n\n#AfricanChildrenFund #ACF #EndChildHunger #FeedAChild #CleanWater #HotMeals #ChildSponsorship #CharityTikTok #NonprofitTikTok #MakeADifference #GivingBack #Africa #DonateToday\n\n📌 צילום רחב של אירוע האכלה המוני עם עשרות ילדים אוכלים ברקע, וחבר צוות שמח מברך/מנופף למצלמה - ז'אנר חדש (זווית צילום רחבה וחגיגית, שונה מכל הז'אנרים הקודמים), pg_021 (gods__love_ministries). ללא בקשת תרומה בכותרת. סרטון שלם (12 שניות), שמיש כולו."
   }
 ]
