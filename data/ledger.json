@@ -21264,5 +21264,177 @@
     "found_at": "2026-12-11T00:30:00Z",
     "status": "rejected",
     "reject_reason": "משך 6 שניות — מתחת לסף המינימלי (10 שניות)."
+  },
+  {
+    "video_id": "7718062688550669599",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7718062688550669599",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 202 שניות — מעל הסף המקסימלי (180 שניות). (נושא עצמו רלוונטי - מזיקי צמחי בית - אך נפסל בגלל אורך)."
+  },
+  {
+    "video_id": "7718030571456236831",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7718030571456236831",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ כללי (זיהוי שיחי גדר ברחוב) — לא צמחי בית/זיהוי/הצלה, מחוץ לבריף."
+  },
+  {
+    "video_id": "7718146016196742413",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7718146016196742413",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ (זריעת זרעים, קידום אפליקציית Seed to Spoon) - מנוגד לבריף."
+  },
+  {
+    "video_id": "7718077786207882516",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7718077786207882516",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "pending_review",
+    "output_asset": "",
+    "caption": "A simple pair of shoes can change a child's whole day — watch the joy when new sandals finally fit! 👣❤️\n\nThanks to supporters like you, children here get the essentials too often overlooked: shoes, meals, clean water, and a caring hand to hold.\n\n$1 a day can change a child's life.\n\nhttps://ac-fund.org/\n\n#AfricanChildrenFund #ACF #EndChildHunger #FeedAChild #CleanWater #HotMeals #ChildSponsorship #CharityTikTok #NonprofitTikTok #MakeADifference #GivingBack #Africa #DonateToday\n\n📌 איש צוות מחלק סנדלים/כפכפים לילדים מתוך ערמה גדולה, ליד מבנה לבנים אדומות, מחזיק פעוט בזרועו - ז'אנר חדש (פריט חלוקה שונה - נעליים, לא מזון), pg_021 (gods__love_ministries). ללא בקשת תרומה בכותרת. סרטון שלם (20 שניות), שמיש כולו. קיים צילום נוסף כמעט זהה מאותו אירוע (7717982490400460052) שנדחה ככפילות."
+  },
+  {
+    "video_id": "7717982490400460052",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7717982490400460052",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "אותה סצנה בדיוק (אותו איש צוות, אותו פעוט, אותה ערמת סנדלים) כמו הסרטון שאושר במקביל (7718077786207882516) - כפילות."
+  },
+  {
+    "video_id": "7717977417469512980",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7717977417469512980",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "צילום סטטי של ילדה יושבת ללא פעולה או הקשר ברור (לא אוכלת/לומדת/משחקת) - אין זיקה ברורה לנושא הסיוע ההומניטרי."
+  },
+  {
+    "video_id": "7717899390479781140",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7717899390479781140",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ילד אוכל אורז ושעועית מקערה בחוץ - זהה לז'אנר 'ילד אוכל' שכבר אושר מספר פעמים בעבר, כפילות."
+  },
+  {
+    "video_id": "7718101502610443541",
+    "asset": "acf",
+    "source_page": "pg_022",
+    "source_url": "https://www.tiktok.com/@raisechidrenshomeuganda/video/7718101502610443541",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "כותרת מורכבת מהאשטאג בודד בלבד ('#sad') - נחשב ספאם לפי הבריף."
+  },
+  {
+    "video_id": "7717976306562125077",
+    "asset": "acf",
+    "source_page": "pg_022",
+    "source_url": "https://www.tiktok.com/@raisechidrenshomeuganda/video/7717976306562125077",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "צילום סטטי של פעוט יושב ללא פעולה או הקשר ברור - אין זיקה ברורה לנושא הסיוע ההומניטרי."
+  },
+  {
+    "video_id": "7718132162859502868",
+    "asset": "acf",
+    "source_page": "pg_023",
+    "source_url": "https://www.tiktok.com/@godsplan.orphanagecentre/video/7718132162859502868",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה דרך GoFundMe ('GoFundMe link in bio') - תבנית בקשת כסף שנדחית באופן עקבי."
+  },
+  {
+    "video_id": "7717929991719128340",
+    "asset": "acf",
+    "source_page": "pg_025",
+    "source_url": "https://www.tiktok.com/@baptistnaturekitchen2/video/7717929991719128340",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "אין ילדים נראים בפריים כלל (שני אנשי צוות מבוגרים בלבד בתנוחה קומית) - אינו עומד בדרישת המיקוד-בילדים של ACF, תקדים קבוע לעמוד זה."
+  },
+  {
+    "video_id": "7718131664421014798",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7718131664421014798",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות מיקום ספציפי שאינו באפריקה ('Los Solares de Milton') - הקשר גיאוגרפי מחוץ לאפריקה, בהתאם לתקדים קבוע."
+  },
+  {
+    "video_id": "7718164418571406606",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7718164418571406606",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך חסר (None); גם מזהה מפורשות את ונצואלה - הקשר גיאוגרפי מפורש שאינו אפריקה."
+  },
+  {
+    "video_id": "7718151558638210317",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7718151558638210317",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 272 שניות — מעל הסף המקסימלי (180 שניות)."
+  },
+  {
+    "video_id": "7718097353256848670",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7718097353256848670",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ציון 80 שנה ל-UNICEF ('UNICEF turns 80 today') - תוכן ציון-דרך ארגוני שנדחה באופן עקבי."
+  },
+  {
+    "video_id": "7717953015067462926",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7717953015067462926",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ציון 80 שנה ל-UNICEF ('Today, UNICEF turns 80') - תוכן ציון-דרך ארגוני שנדחה באופן עקבי."
+  },
+  {
+    "video_id": "7718073375834328353",
+    "asset": "acf",
+    "source_page": "pg_036",
+    "source_url": "https://www.tiktok.com/@worldfoodprogramme/video/7718073375834328353",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 181 שניות — מעל הסף המקסימלי (180 שניות); גם תוכן ממוקד-איש צוות/מספר סיפורים, לא ילדים."
+  },
+  {
+    "video_id": "7718022849876790546",
+    "asset": "acf",
+    "source_page": "pg_040",
+    "source_url": "https://www.tiktok.com/@sos_cv_botswana/video/7718022849876790546",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 8 שניות — מתחת לסף המינימלי (10 שניות); גם הכרזת הרשמה לאירוע ('Register now!!!! Only 36 spaces!!!!') - תבנית שנדחית באופן עקבי מעמוד זה."
+  },
+  {
+    "video_id": "7718073390032112918",
+    "asset": "acf",
+    "source_page": "pg_043",
+    "source_url": "https://www.tiktok.com/@plan.international/video/7718073390032112918",
+    "found_at": "2026-12-12T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את נפאל ('#Nepal #NepalFlashFloods') - הקשר גיאוגרפי מפורש שאינו אפריקה, בהתאם לתקדים קבוע."
   }
 ]
