@@ -21509,5 +21509,59 @@
     "found_at": "2026-12-13T00:30:00Z",
     "status": "rejected",
     "reject_reason": "משך 284 שניות — מעל הסף המקסימלי (180 שניות)."
+  },
+  {
+    "video_id": "7718151555639151902",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7718151555639151902",
+    "found_at": "2026-12-14T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן על PVC domes/hoop houses - מבנה גינון חוץ, מנוגד לכלל 'ללא גינון ירקות/חוץ' של Planty."
+  },
+  {
+    "video_id": "7718826720744181010",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7718826720744181010",
+    "found_at": "2026-12-14T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "כותרת זהה ('Behind every orphan child is a story of loss...') לתבנית שנדחתה כבר פעמיים בעבר (1/12, 12/12) כז'אנר 'הגשת אורז ותבשיל', כפילות."
+  },
+  {
+    "video_id": "7718646092086168852",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7718646092086168852",
+    "found_at": "2026-12-14T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת תבשיל ואורז לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר 'הגשת אורז ותבשיל' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7718908121057414414",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7718908121057414414",
+    "found_at": "2026-12-14T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את אפגניסטן ('In Afghanistan') - הקשר גיאוגרפי מפורש שאינו אפריקה, בהתאם לתקדים קבוע."
+  },
+  {
+    "video_id": "7718873797906025750",
+    "asset": "acf",
+    "source_page": "pg_033",
+    "source_url": "https://www.tiktok.com/@savechildrenuk/video/7718873797906025750",
+    "found_at": "2026-12-14T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את אוקראינה ותוכן מלחמה ('drone attack on their warehouse... in Ukraine') - אזור קונפליקט שנדחה באופן עקבי."
+  },
+  {
+    "video_id": "7718854018314849549",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7718854018314849549",
+    "found_at": "2026-12-14T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 458 שניות — מעל הסף המקסימלי (180 שניות); גם תוכן ציון 80 שנה ל-UNICEF שנדחה באופן עקבי."
   }
 ]
