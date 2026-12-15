@@ -21563,5 +21563,122 @@
     "found_at": "2026-12-14T00:30:00Z",
     "status": "rejected",
     "reject_reason": "משך 458 שניות — מעל הסף המקסימלי (180 שניות); גם תוכן ציון 80 שנה ל-UNICEF שנדחה באופן עקבי."
+  },
+  {
+    "video_id": "7719176716719099166",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7719176716719099166",
+    "found_at": "2026-12-15T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ כללי (זיהוי עץ בפארק) — לא צמחי בית/זיהוי/הצלה, מחוץ לבריף."
+  },
+  {
+    "video_id": "7719144309982760222",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7719144309982760222",
+    "found_at": "2026-12-15T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון חוץ כללי (שיחי גדר פורחים) — לא צמחי בית/זיהוי/הצלה, מחוץ לבריף."
+  },
+  {
+    "video_id": "7719216527462976781",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7719216527462976781",
+    "found_at": "2026-12-15T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן לא רלוונטי (עיזים בחווה) - לא קשור לצמחים כלל, מחוץ לבריף."
+  },
+  {
+    "video_id": "7719195440754838804",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7719195440754838804",
+    "found_at": "2026-12-15T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 8 שניות — מתחת לסף המינימלי (10 שניות); גם קריאה מפורשת לתרומה ('Link in bio')."
+  },
+  {
+    "video_id": "7719091130259787029",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7719091130259787029",
+    "found_at": "2026-12-15T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת תבשיל ואורז לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר 'הגשת אורז ותבשיל' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7718985663122672917",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7718985663122672917",
+    "found_at": "2026-12-15T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "אותו ילד, אותה תלבושת מאולתרת (דלי ירוק + ירקות) ואותו מיקום בדיוק כמו הסרטון שאושר ב-12/12 - כפילות (מופע רביעי של אותה סצנה)."
+  },
+  {
+    "video_id": "7719221540721609997",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7719221540721609997",
+    "found_at": "2026-12-15T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "סרטון ראיון/משחק מופק עם כתוביות מסך וקריינות ('Kids at a Compassion center answering big questions') - תוכן שיווקי מופק, לא תיעוד שטח."
+  },
+  {
+    "video_id": "7719276224534613262",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7719276224534613262",
+    "found_at": "2026-12-15T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך חסר (None); גם תוכן על חקלאות אמריקאית ('American agriculture') - הקשר מקומי בארה\"ב, מנוגד לבריף."
+  },
+  {
+    "video_id": "7719268090608962829",
+    "asset": "acf",
+    "source_page": "pg_032",
+    "source_url": "https://www.tiktok.com/@savethechildrenus/video/7719268090608962829",
+    "found_at": "2026-12-15T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן אדבוקסי/פוליטי (שאלות למזכ\"ל האו\"ם הבא) - לא תיעוד שטח; גם קריאה מפורשת ('Tap the link in our bio')."
+  },
+  {
+    "video_id": "7719252011442638093",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7719252011442638093",
+    "found_at": "2026-12-15T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 217 שניות — מעל הסף המקסימלי (180 שניות); גם תוכן ציון 80 שנה ל-UNICEF שנדחה באופן עקבי."
+  },
+  {
+    "video_id": "7719192677832559894",
+    "asset": "acf",
+    "source_page": "pg_037",
+    "source_url": "https://www.tiktok.com/@actionagainsthungeruk/video/7719192677832559894",
+    "found_at": "2026-12-15T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "אין ילדים נראים בפריים כלל (שתי נשות צוות מבוגרות בלבד, ברכת חג מולד במשרד) - אינו עומד בדרישת המיקוד-בילדים של ACF."
+  },
+  {
+    "video_id": "7719221264027553054",
+    "asset": "acf",
+    "source_page": "pg_039",
+    "source_url": "https://www.tiktok.com/@nokidhungry/video/7719221264027553054",
+    "found_at": "2026-12-15T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן אדבוקסי/מדיניות על 'Farm Bill' האמריקאי בקונגרס - מדיניות ממשלתית מקומית בארה\"ב, מנוגד לבריף."
+  },
+  {
+    "video_id": "7719182767023590695",
+    "asset": "acf",
+    "source_page": "pg_043",
+    "source_url": "https://www.tiktok.com/@plan.international/video/7719182767023590695",
+    "found_at": "2026-12-15T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את עזה ('12-year-old Samar in Gaza'); גם קריאה מפורשת לתרומה ('Donate today')."
   }
 ]
