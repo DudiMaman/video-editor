@@ -21680,5 +21680,87 @@
     "found_at": "2026-12-15T00:30:00Z",
     "status": "rejected",
     "reject_reason": "מזהה מפורשות את עזה ('12-year-old Samar in Gaza'); גם קריאה מפורשת לתרומה ('Donate today')."
+  },
+  {
+    "video_id": "7719580657315237172",
+    "asset": "sample",
+    "source_page": "pg_015",
+    "source_url": "https://www.tiktok.com/@bloomiq.health/video/7719580657315237172",
+    "found_at": "2026-12-16T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "כתוביות צרובות בשפה זרה (רוסית); גם פנים של אדם בפוקוס לאורך כל הסרטון; וגם תוכן לא רלוונטי כלל (אינו עוסק בצמחים) - פסול לפי כמה כללים."
+  },
+  {
+    "video_id": "7719546419815648542",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7719546419815648542",
+    "found_at": "2026-12-16T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 210 שניות — מעל הסף המקסימלי (180 שניות); גם תוכן גינון חוץ (גינה לכדורגל)."
+  },
+  {
+    "video_id": "7719515490405649695",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7719515490405649695",
+    "found_at": "2026-12-16T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 197 שניות — מעל הסף המקסימלי (180 שניות); גם תוכן גינון חוץ."
+  },
+  {
+    "video_id": "7719573506576420117",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7719573506576420117",
+    "found_at": "2026-12-16T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן תפילה דתית מלא ('Dear Heavenly Father...') - תוכן דתי, לא תיעוד שטח."
+  },
+  {
+    "video_id": "7719482327675440405",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7719482327675440405",
+    "found_at": "2026-12-16T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת אורז ותבשיל לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר 'הגשת אורז ותבשיל' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7719669417432386829",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7719669417432386829",
+    "found_at": "2026-12-16T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות אזור אמריקה הלטינית ('homicide rate... in Latin America'); תוכן סטטיסטי/אדבוקסי - הקשר גיאוגרפי מפורש שאינו אפריקה."
+  },
+  {
+    "video_id": "7719317644599397646",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7719317644599397646",
+    "found_at": "2026-12-16T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן סטטיסטי/אדבוקסי קשה ('Deaths, injury, recruitment, coercion, exploitation and sexual violence') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7719549857886653729",
+    "asset": "acf",
+    "source_page": "pg_043",
+    "source_url": "https://www.tiktok.com/@plan.international/video/7719549857886653729",
+    "found_at": "2026-12-16T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "הסבר/אדבוקסי על תופעת אל ניניו (El Niño) - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7719578356089507085",
+    "asset": "acf",
+    "source_page": "pg_030",
+    "source_url": "https://www.tiktok.com/@childfundinternational/video/7719578356089507085",
+    "found_at": "2026-12-16T00:30:00Z",
+    "status": "pending_review",
+    "output_asset": "",
+    "caption": "Remember when happiness was just a jump rope and your best friend? These girls at a school you help support just reminded us. 🤗\n\nThanks to supporters like you, children here get three hot meals a day, clean water, and a safe place to learn, play and just be kids.\n\n$1 a day can change a child's life.\n\nhttps://ac-fund.org/\n\n#AfricanChildrenFund #ACF #EndChildHunger #FeedAChild #CleanWater #HotMeals #ChildSponsorship #CharityTikTok #NonprofitTikTok #MakeADifference #GivingBack #Africa #DonateToday\n\n📌 שתי ילדות משחקות בחבל קפיצה בחצר בית ספר בשטח ירוק, pg_030 (childfundinternational, אוגנדה) - ז'אנר חדש: משחק/שמחה בחוץ, ללא פריט מזון, מכבד ומשמח, ללא בקשת תרומה בכותרת. סרטון שלם (30 שניות), שמיש כולו."
   }
 ]
