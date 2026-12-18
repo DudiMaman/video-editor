@@ -21880,5 +21880,122 @@
     "found_at": "2026-12-17T00:30:00Z",
     "status": "rejected",
     "reject_reason": "סדרת 'Unexpected Christmas Gifts' (חלק 3) - תוכן תוכן/מתנות חג מולד שנדחה באופן עקבי בעבר (חלק 1 וחלק 2)."
+  },
+  {
+    "video_id": "7720289088586140958",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7720289088586140958",
+    "found_at": "2026-12-18T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון ירקות חוץ (ערוגת ירקות קיץ) — מנוגד לכלל 'ללא גינון ירקות/חוץ' של Planty."
+  },
+  {
+    "video_id": "7720257111174778142",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7720257111174778142",
+    "found_at": "2026-12-18T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 188 שניות — מעל הסף המקסימלי (180 שניות)."
+  },
+  {
+    "video_id": "7720372173126257950",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7720372173126257950",
+    "found_at": "2026-12-18T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן ציון-דרך של הערוץ/אפליקציה ('Nine years ago... we released Seed to Spoon') - לא טיפול/זיהוי צמחים, מחוץ לבריף."
+  },
+  {
+    "video_id": "7720359226450775317",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7720359226450775317",
+    "found_at": "2026-12-18T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת אורז לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר 'הגשת אורז ותבשיל' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7720334051344895252",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7720334051344895252",
+    "found_at": "2026-12-18T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה ('Link in bio') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7720218821335731476",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7720218821335731476",
+    "found_at": "2026-12-18T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ילד רוקד מול קהל ילדים - זהה לז'אנר 'ריקוד/הופעה מול קהל' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7720167918020889862",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7720167918020889862",
+    "found_at": "2026-12-18T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "ילדים מרימים ידיים בתנוחת תפילה מעל צלחות אוכל (צילום רחב) - זהה לז'אנר 'תנוחת תפילה מעל אוכל' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7720118563998010630",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7720118563998010630",
+    "found_at": "2026-12-18T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה ('Tap the link in bio and give whatever you can afford today') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7720401015081651470",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7720401015081651470",
+    "found_at": "2026-12-18T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את אינדונזיה ('Compassion center in Indonesia') - הקשר גיאוגרפי מפורש שאינו אפריקה, בהתאם לתקדים קבוע."
+  },
+  {
+    "video_id": "7720057698896596237",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7720057698896596237",
+    "found_at": "2026-12-18T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קמפיין מתנה/תרומה לכבוד מישהו ('Give a gift in their honor') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7720078465063603469",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7720078465063603469",
+    "found_at": "2026-12-18T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את ונצואלה ('earthquakes struck Venezuela') + קישור תרומה מפורש - הקשר גיאוגרפי מפורש שאינו אפריקה."
+  },
+  {
+    "video_id": "7720308737063406870",
+    "asset": "acf",
+    "source_page": "pg_033",
+    "source_url": "https://www.tiktok.com/@savechildrenuk/video/7720308737063406870",
+    "found_at": "2026-12-18T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קמפיין מקומי מזוהה בבריטניה ('the baby bank at PCCS - Pregnancy Counselling...') - הקשר סותר מפורש לפי הבריף."
+  },
+  {
+    "video_id": "7720378067893456159",
+    "asset": "acf",
+    "source_page": "pg_035",
+    "source_url": "https://www.tiktok.com/@charitywater/video/7720378067893456159",
+    "found_at": "2026-12-18T00:30:00Z",
+    "status": "rejected",
+    "reject_reason": "קמפיין תרומה עונתי/חגיגי ('Clean water is the perfect gift this holiday season') - לא תיעוד שטח."
   }
 ]
