@@ -21997,5 +21997,95 @@
     "found_at": "2026-12-18T00:30:00Z",
     "status": "rejected",
     "reject_reason": "קמפיין תרומה עונתי/חגיגי ('Clean water is the perfect gift this holiday season') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7720660212620807454",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7720660212620807454",
+    "found_at": "2026-12-19T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון פרחים בחוץ (ערוגת גינה, 'gardentok') + קידום מפורש של אפליקציית PlantSnap ('ask Flora in PlantSnap') - גם חוץ וגם מותג ברשימה השחורה."
+  },
+  {
+    "video_id": "7720628689599253774",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7720628689599253774",
+    "found_at": "2026-12-19T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 223 שניות - מעל הסף המקסימלי (180 שניות); גם תוכן גינון פירות חוץ (growyourownfood)."
+  },
+  {
+    "video_id": "7720401248339365150",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7720401248339365150",
+    "found_at": "2026-12-19T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "פני ילדה פרטית בפוקוס ברור לאורך כל הסרטון (מחזיקה עציץ מתנה למורה) - מנוגד לכלל 'ללא פנים של אנשים פרטיים בפוקוס' של Planty."
+  },
+  {
+    "video_id": "7720592865814007061",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7720592865814007061",
+    "found_at": "2026-12-19T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "תבנית טקסט דתית חוזרת ('We trust God with what we cannot control...') - כפילות של קטגוריית תוכן דתי שנדחתה פעמים רבות בעבר."
+  },
+  {
+    "video_id": "7720499559989873941",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7720499559989873941",
+    "found_at": "2026-12-19T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "ילד רוקד לבד מול קהל ילדים ליד מבנה לבנים אדומות - זהה לז'אנר 'ריקוד/הופעה מול קהל' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7720634370448559373",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7720634370448559373",
+    "found_at": "2026-12-19T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "הקשר גיאוגרפי מפורש של אמריקה הלטינית/קולומביה (אכילת 'arepas', לבוש מסורתי בצבעי דגל קולומביה) - אינו אפריקה; גם תוכן מספר-סיפור מופק של Compassion."
+  },
+  {
+    "video_id": "7720736323040054542",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7720736323040054542",
+    "found_at": "2026-12-19T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את אוקראינה ('For families in Ukraine', '#ChristmasInUkraine') - הקשר גיאוגרפי מפורש שאינו אפריקה."
+  },
+  {
+    "video_id": "7720787929907432718",
+    "asset": "acf",
+    "source_page": "pg_030",
+    "source_url": "https://www.tiktok.com/@childfundinternational/video/7720787929907432718",
+    "found_at": "2026-12-19T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את הונדורס ('Happy holidays from Honduras!') + קריאה לתרומה ('donations this December go TWICE as far') - הקשר גיאוגרפי מפורש שאינו אפריקה."
+  },
+  {
+    "video_id": "7720690023695158542",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7720690023695158542",
+    "found_at": "2026-12-19T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן הסברתי/אדבוקסי עם שגריר רצון טוב מפורסם (Orlando Bloom) מסביר על משבר אבולה - לא תיעוד שטח, בהתאם לכלל הבריף."
+  },
+  {
+    "video_id": "7720680637924904206",
+    "asset": "acf",
+    "source_page": "pg_039",
+    "source_url": "https://www.tiktok.com/@nokidhungry/video/7720680637924904206",
+    "found_at": "2026-12-19T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן מדיניות אמריקאית ביתית ('Congress passed the bipartisan Farm Bill') - כפילות של קטגוריית Farm Bill/SNAP שנדחתה פעמים רבות בעבר."
   }
 ]
