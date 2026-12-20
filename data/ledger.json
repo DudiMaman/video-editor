@@ -22087,5 +22087,68 @@
     "found_at": "2026-12-19T00:15:00Z",
     "status": "rejected",
     "reject_reason": "תוכן מדיניות אמריקאית ביתית ('Congress passed the bipartisan Farm Bill') - כפילות של קטגוריית Farm Bill/SNAP שנדחתה פעמים רבות בעבר."
+  },
+  {
+    "video_id": "7720685273977195807",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7720685273977195807",
+    "found_at": "2026-12-20T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 8 שניות - מתחת לסף המינימלי (10 שניות); גם תוכן שתייה חמה, לא קשור לצמחי בית."
+  },
+  {
+    "video_id": "7721052203569450261",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7721052203569450261",
+    "found_at": "2026-12-20T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "תבנית טקסט דתית חוזרת ('We trust God with what we cannot control...') - כפילות של קטגוריית תוכן דתי שנדחתה פעמים רבות בעבר."
+  },
+  {
+    "video_id": "7720875323054640390",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7720875323054640390",
+    "found_at": "2026-12-20T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "הפצת סלי מזון לאלמנות וקשישות - אין ילדים במוקד הסרטון, לא תואם את נושא ACF (סיוע הומניטרי לילדים ספציפית)."
+  },
+  {
+    "video_id": "7721041595360955661",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7721041595360955661",
+    "found_at": "2026-12-20T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה חד-פעמית לחג ('Not ready for a monthly commitment? You can give once this Christmas') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7721006612680363277",
+    "asset": "acf",
+    "source_page": "pg_032",
+    "source_url": "https://www.tiktok.com/@savechildrenuk/video/7721006612680363277",
+    "found_at": "2026-12-20T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את עזה ('Children in Gaza are facing a new threat...') - הקשר גיאוגרפי מפורש שאינו אפריקה, בהתאם לתקדים קבוע."
+  },
+  {
+    "video_id": "7721014600203881758",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7721014600203881758",
+    "found_at": "2026-12-20T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את אפגניסטן ('a 19-year-old girl in Afghanistan') + תוכן אדבוקסי מפורש ('Watch and share this video to call for education') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7720302243550989607",
+    "asset": "acf",
+    "source_page": "pg_043",
+    "source_url": "https://www.tiktok.com/@plan.international/video/7720302243550989607",
+    "found_at": "2026-12-20T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "כשל חילוץ קבוע של yt-dlp ('No video formats found') בשלושה ניסיונות רצופים (18/12, 19/12, 20/12) - הסרטון כנראה לא זמין עוד במקור."
   }
 ]
