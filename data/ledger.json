@@ -22150,5 +22150,68 @@
     "found_at": "2026-12-20T00:15:00Z",
     "status": "rejected",
     "reject_reason": "כשל חילוץ קבוע של yt-dlp ('No video formats found') בשלושה ניסיונות רצופים (18/12, 19/12, 20/12) - הסרטון כנראה לא זמין עוד במקור."
+  },
+  {
+    "video_id": "7720702194109910303",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7720702194109910303",
+    "found_at": "2026-12-21T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן ערוגות מוגבהות בחוץ ('raised beds get winter coats') - גינון חוץ, מנוגד לכלל 'ללא גינון חוץ' של Planty."
+  },
+  {
+    "video_id": "7721424074949283092",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7721424074949283092",
+    "found_at": "2026-12-21T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת אורז ותבשיל לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר 'הגשת אורז ותבשיל' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7721342515781111060",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7721342515781111060",
+    "found_at": "2026-12-21T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת אורז ותבשיל לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר 'הגשת אורז ותבשיל' שכבר אושר בעבר, כפילות (אותה סצנה/איש צוות כמו המועמד הקודם)."
+  },
+  {
+    "video_id": "7721445153516309774",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7721445153516309774",
+    "found_at": "2026-12-21T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את פרו ('In northern Peru, that looked like a local church team...') - הקשר גיאוגרפי מפורש שאינו אפריקה."
+  },
+  {
+    "video_id": "7720440580316138766",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7720440580316138766",
+    "found_at": "2026-12-21T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "כשל חילוץ קבוע של yt-dlp ('No video formats found') בשלושה ניסיונות רצופים (19/12, 20/12, 21/12) - הסרטון כנראה לא זמין עוד במקור."
+  },
+  {
+    "video_id": "7721447668882459917",
+    "asset": "acf",
+    "source_page": "pg_030",
+    "source_url": "https://www.tiktok.com/@childfundinternational/video/7721447668882459917",
+    "found_at": "2026-12-21T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "סדרת 'Recipe of the Week' מופקת של ChildFund - כפילות של קטגוריית תוכן מופק שנדחתה בעבר; גם מזהה מפורשות את ברזיל וכולל קריאה מפורשת לתרומה עם התאמה כספית."
+  },
+  {
+    "video_id": "7721308087977594125",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7721308087977594125",
+    "found_at": "2026-12-21T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את עזה ('Battling early winter rains in Gaza') - הקשר גיאוגרפי מפורש שאינו אפריקה, בהתאם לתקדים קבוע."
   }
 ]
