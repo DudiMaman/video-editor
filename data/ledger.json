@@ -22330,5 +22330,86 @@
     "found_at": "2026-12-22T00:20:00Z",
     "status": "rejected",
     "reject_reason": "תוכן ציון-דרך ארגוני לסוף שנה ('Plan reached 16.9 million girls around the world... Happy New Year!') - סיכום הישגים גלובלי של הארגון, לא תיעוד שטח ספציפי."
+  },
+  {
+    "video_id": "7722177007466892558",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7722177007466892558",
+    "found_at": "2026-12-23T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "קידום מפורש של מתנת פרימיום לאפליקציית PlantSnap ('Get PlantSnap Premium for LIFE... Link in bio') - תוכן שיווקי/PR, מותג ברשימה השחורה."
+  },
+  {
+    "video_id": "7722143673663769886",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7722143673663769886",
+    "found_at": "2026-12-23T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
+  },
+  {
+    "video_id": "7722112984985734431",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7722112984985734431",
+    "found_at": "2026-12-23T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
+  },
+  {
+    "video_id": "7720709781362642207",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7720709781362642207",
+    "found_at": "2026-12-23T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון ירקות חוץ מפורש (#VegetableGardening #GrowYourOwnFood) - מנוגד לכלל 'ללא גינון ירקות/חוץ' של Planty."
+  },
+  {
+    "video_id": "7722188163128495381",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7722188163128495381",
+    "found_at": "2026-12-23T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "חלוקת פלחי אבטיח לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר 'חלוקת פירות' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7722063697702554900",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7722063697702554900",
+    "found_at": "2026-12-23T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת חלב+לחם+בננה לילדים ליד מבנה לבנים אדומות - זהה לז'אנר 'הגשת חלב ולחם' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7722155869311421709",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7722155869311421709",
+    "found_at": "2026-12-23T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לחסות/תרומה ('Some gifts last a season. Sponsorship lasts for years.') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7722221913631673613",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7722221913631673613",
+    "found_at": "2026-12-23T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "חלק 4 בסדרת 'Unexpected Christmas Gifts' המופקת של worldvisionusa - כפילות של סדרה שנדחתה כבר שלוש פעמים קודם; גם תוכן דתי מפורש ('The Gift of Knowing Jesus')."
+  },
+  {
+    "video_id": "7722066195813354791",
+    "asset": "acf",
+    "source_page": "pg_036",
+    "source_url": "https://www.tiktok.com/@wfp/video/7722066195813354791",
+    "found_at": "2026-12-23T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את עזה ('In Gaza, families continue to face devastating hunger') - הקשר גיאוגרפי מפורש שאינו אפריקה, בהתאם לתקדים קבוע."
   }
 ]
