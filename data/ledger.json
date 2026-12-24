@@ -22411,5 +22411,113 @@
     "found_at": "2026-12-23T00:20:00Z",
     "status": "rejected",
     "reject_reason": "מזהה מפורשות את עזה ('In Gaza, families continue to face devastating hunger') - הקשר גיאוגרפי מפורש שאינו אפריקה, בהתאם לתקדים קבוע."
+  },
+  {
+    "video_id": "7722516098800684318",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7722516098800684318",
+    "found_at": "2026-12-24T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
+  },
+  {
+    "video_id": "7722484198648466718",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7722484198648466718",
+    "found_at": "2026-12-24T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 252 שניות - מעל הסף המקסימלי (180 שניות)."
+  },
+  {
+    "video_id": "7720714847289167135",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7720714847289167135",
+    "found_at": "2026-12-24T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון ירקות חוץ (#VegetableGarden) + קידום מפורש של אפליקציית Seed to Spoon - גינון חוץ ומותג מתחרה, לא צמחי בית."
+  },
+  {
+    "video_id": "7722532791023422772",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7722532791023422772",
+    "found_at": "2026-12-24T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה ('Link in bio to support') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7722440308276956437",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7722440308276956437",
+    "found_at": "2026-12-24T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "חלוקת פלחי אבטיח לילדים ליד מבנה לבנים אדומות - זהה לז'אנר 'חלוקת פירות' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7722339543659138305",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7722339543659138305",
+    "found_at": "2026-12-24T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "חלוקת פלחי אבטיח לילדה ליד מבנה לבנים אדומות - זהה לז'אנר 'חלוקת פירות' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7722532332955045134",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7722532332955045134",
+    "found_at": "2026-12-24T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 8 שניות - מתחת לסף המינימלי (10 שניות)."
+  },
+  {
+    "video_id": "7722590640936094984",
+    "asset": "acf",
+    "source_page": "pg_027",
+    "source_url": "https://www.tiktok.com/@baptistnaturekitchen2/video/7722590640936094984",
+    "found_at": "2026-12-24T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 8 שניות - מתחת לסף המינימלי (10 שניות); גם קריאה מפורשת לתרומה ('A HUMBLE APPEAL FOR SUPPORT')."
+  },
+  {
+    "video_id": "7722531170835123474",
+    "asset": "acf",
+    "source_page": "pg_027",
+    "source_url": "https://www.tiktok.com/@baptistnaturekitchen2/video/7722531170835123474",
+    "found_at": "2026-12-24T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
+  },
+  {
+    "video_id": "7722563289993006349",
+    "asset": "acf",
+    "source_page": "pg_032",
+    "source_url": "https://www.tiktok.com/@savechildrenuk/video/7722563289993006349",
+    "found_at": "2026-12-24T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את עזה ('children in Gaza have nowhere to escape the cold') - הקשר גיאוגרפי מפורש שאינו אפריקה."
+  },
+  {
+    "video_id": "7722505544954563873",
+    "asset": "acf",
+    "source_page": "pg_033",
+    "source_url": "https://www.tiktok.com/@savethechildren/video/7722505544954563873",
+    "found_at": "2026-12-24T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "סרטון סיכום-שנה מופק ('2026: THE YEAR IN PICTURES') - תוכן ציון-דרך ארגוני, לא תיעוד שטח ספציפי."
+  },
+  {
+    "video_id": "7722450677649132822",
+    "asset": "acf",
+    "source_page": "pg_043",
+    "source_url": "https://www.tiktok.com/@plan.international/video/7722450677649132822",
+    "found_at": "2026-12-24T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות פליטים רוהינגה ('one of 1.2 million displaced Rohingya') - הקשר גיאוגרפי מפורש שאינו אפריקה (מיאנמר/בנגלדש)."
   }
 ]
