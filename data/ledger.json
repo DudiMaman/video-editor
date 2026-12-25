@@ -22519,5 +22519,95 @@
     "found_at": "2026-12-24T00:20:00Z",
     "status": "rejected",
     "reject_reason": "מזהה מפורשות פליטים רוהינגה ('one of 1.2 million displaced Rohingya') - הקשר גיאוגרפי מפורש שאינו אפריקה (מיאנמר/בנגלדש)."
+  },
+  {
+    "video_id": "7722886328173514014",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7722886328173514014",
+    "found_at": "2026-12-25T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
+  },
+  {
+    "video_id": "7722855113932557599",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7722855113932557599",
+    "found_at": "2026-12-25T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 201 שניות - מעל הסף המקסימלי (180 שניות); גם תוכן עצי חוץ (יew trees)."
+  },
+  {
+    "video_id": "7720713036272520479",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7720713036272520479",
+    "found_at": "2026-12-25T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון ירקות חוץ משפחתי (#FamilyGardening #growyourownfood) - מנוגד לכלל 'ללא גינון חוץ' של Planty."
+  },
+  {
+    "video_id": "7722918764945214740",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7722918764945214740",
+    "found_at": "2026-12-25T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "איש בכובע דלי ירוק + תחפושת עלים רוקד לבד מול קיר לבנים - התאמה מדויקת לז'אנר 'ריקוד תחפושתי קומי' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7722808828584135937",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7722808828584135937",
+    "found_at": "2026-12-25T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה ('Share a meal today. Link in bio') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7722781244253064500",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7722781244253064500",
+    "found_at": "2026-12-25T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת חלב+לחם+בננה לילדים ליד מבנה לבנים אדומות - זהה לז'אנר 'הגשת חלב ולחם' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7722679110408867093",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7722679110408867093",
+    "found_at": "2026-12-25T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת חלב+לחם+בננה לילדים ליד מבנה לבנים אדומות - זהה לז'אנר 'הגשת חלב ולחם' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7722872781083299092",
+    "asset": "acf",
+    "source_page": "pg_023",
+    "source_url": "https://www.tiktok.com/@godsplan.orphanagecentre/video/7722872781083299092",
+    "found_at": "2026-12-25T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 5 שניות - מתחת לסף המינימלי (10 שניות); גם כותרת ספאם ('@rh')."
+  },
+  {
+    "video_id": "7722899145215724814",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7722899145215724814",
+    "found_at": "2026-12-25T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן עדות מופק/מבוים (ילדים עם מיקרופונים מדברים לקמרה בפורמט ראיון מובנה) - תוכן שיווקי/PR, לא תיעוד שטח ספונטני."
+  },
+  {
+    "video_id": "7722177544694304039",
+    "asset": "acf",
+    "source_page": "pg_043",
+    "source_url": "https://www.tiktok.com/@plan.international/video/7722177544694304039",
+    "found_at": "2026-12-25T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "כשל חילוץ קבוע של yt-dlp ('No video formats found') בשלושה ניסיונות רצופים (23/12, 24/12, 25/12) - הסרטון כנראה לא זמין עוד במקור."
   }
 ]
