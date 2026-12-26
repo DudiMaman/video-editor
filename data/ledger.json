@@ -22609,5 +22609,77 @@
     "found_at": "2026-12-25T00:20:00Z",
     "status": "rejected",
     "reject_reason": "כשל חילוץ קבוע של yt-dlp ('No video formats found') בשלושה ניסיונות רצופים (23/12, 24/12, 25/12) - הסרטון כנראה לא זמין עוד במקור."
+  },
+  {
+    "video_id": "7723257005128944926",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7723257005128944926",
+    "found_at": "2026-12-26T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
+  },
+  {
+    "video_id": "7723225891827993887",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7723225891827993887",
+    "found_at": "2026-12-26T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
+  },
+  {
+    "video_id": "7720708756769705246",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7720708756769705246",
+    "found_at": "2026-12-26T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 8 שניות - מתחת לסף המינימלי (10 שניות)."
+  },
+  {
+    "video_id": "7723367324824227085",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7723367324824227085",
+    "found_at": "2026-12-26T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה ('Your support helps make it possible') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7722571036666924302",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7722571036666924302",
+    "found_at": "2026-12-26T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "כשל חילוץ קבוע של yt-dlp ('No video formats found') בשלושה ניסיונות רצופים (24/12, 25/12, 26/12) - הסרטון כנראה לא זמין עוד במקור."
+  },
+  {
+    "video_id": "7723209784501030157",
+    "asset": "acf",
+    "source_page": "pg_030",
+    "source_url": "https://www.tiktok.com/@childfundinternational/video/7723209784501030157",
+    "found_at": "2026-12-26T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 6 שניות - מתחת לסף המינימלי (10 שניות)."
+  },
+  {
+    "video_id": "7723030458673433887",
+    "asset": "acf",
+    "source_page": "pg_030",
+    "source_url": "https://www.tiktok.com/@childfundinternational/video/7723030458673433887",
+    "found_at": "2026-12-26T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה עם התאמה כספית ('donate during our 31 Days of Holiday Hope and your gift will be matched') - לא תיעוד שטח, למרות שהמיקום (גינאה) באפריקה."
+  },
+  {
+    "video_id": "7723289113071242529",
+    "asset": "acf",
+    "source_page": "pg_033",
+    "source_url": "https://www.tiktok.com/@savethechildren/video/7723289113071242529",
+    "found_at": "2026-12-26T00:15:00Z",
+    "status": "rejected",
+    "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
   }
 ]
