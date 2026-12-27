@@ -22681,5 +22681,51 @@
     "found_at": "2026-12-26T00:15:00Z",
     "status": "rejected",
     "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
+  },
+  {
+    "video_id": "7723643823192050965",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7723643823192050965",
+    "found_at": "2026-12-27T00:20:00Z",
+    "status": "pending_review",
+    "caption": "This little one couldn't wait for his slice. 🎂❤️\n\nAt our feeding stations, Christmas means more than songs — it means every child gets three hot meals a day, clean water, and a seat in the local school. $1 a day changes a life. Sponsor a child today and be part of their story all year long.\n\nhttps://ac-fund.org/\n\n#AfricanChildrenFund #ACF #EndChildHunger #FeedAChild #CleanWater #HotMeals #ChildSponsorship #CharityTikTok #NonprofitTikTok #MakeADifference #GivingBack #Africa #DonateToday\n\n📌 ילדים מקבלים פרוסות עוגת חג המולד בתור ליד מבנה לבנים אדומות - ז'אנר חדש (עוגה), לא כפילות של ז'אנרי ההפצה שאושרו בעבר (פירות/חלב-לחם/אורז). וידאו קצר (13 שניות) - שימוש מלא, אין צורך בחיתוך.",
+    "output_asset": ""
+  },
+  {
+    "video_id": "7720721326540868894",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7720721326540868894",
+    "found_at": "2026-12-27T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון ירקות חוץ מפורש (#VegetableGardening #GrowYourOwnFood) + קידום אפליקציית Seed to Spoon - לא צמחי בית."
+  },
+  {
+    "video_id": "7723446126849953025",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7723446126849953025",
+    "found_at": "2026-12-27T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "צילום רחב של איש צוות מחבק ילד ומנופף לקמרה מול קהל ילדים שמח עם עוגת חג - זהה לז'אנר 'צילום רחב שמח + איש צוות מנופף' שכבר אושר בעבר (10/12), כפילות."
+  },
+  {
+    "video_id": "7723665683065703694",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7723665683065703694",
+    "found_at": "2026-12-27T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן תפילה דתית מפורש ('pray the Lord's Prayer') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7722880542764567839",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7722880542764567839",
+    "found_at": "2026-12-27T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "כשל חילוץ קבוע של yt-dlp ('No video formats found') בשלושה ניסיונות רצופים (25/12, 26/12, 27/12) - הסרטון כנראה לא זמין עוד במקור."
   }
 ]
