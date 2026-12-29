@@ -22791,5 +22791,86 @@
     "found_at": "2026-12-28T00:20:00Z",
     "status": "rejected",
     "reject_reason": "תוכן הסברתי/אדבוקסי כללי על מודל השותפות של UNICEF ('Watch to learn more') - לא תיעוד שטח של ילדים ספציפיים."
+  },
+  {
+    "video_id": "7724371018902506782",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7724371018902506782",
+    "found_at": "2026-12-29T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
+  },
+  {
+    "video_id": "7724339031353363742",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7724339031353363742",
+    "found_at": "2026-12-29T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
+  },
+  {
+    "video_id": "7724489793186352414",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7724489793186352414",
+    "found_at": "2026-12-29T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון ירקות חוץ משפחתי (#VegetableGardening #FamilyGardening #GardenRecap) - מנוגד לכלל 'ללא גינון חוץ' של Planty."
+  },
+  {
+    "video_id": "7724212765681978644",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7724212765681978644",
+    "found_at": "2026-12-29T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת אורז ותבשיל לילדים בתור ליד מבנה לבנים אדומות (אותה סצנה/איש צוות) - זהה לז'אנר 'הגשת אורז ותבשיל' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7724274744161291541",
+    "asset": "acf",
+    "source_page": "pg_023",
+    "source_url": "https://www.tiktok.com/@godsplan.orphanagecentre/video/7724274744161291541",
+    "found_at": "2026-12-29T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת אורז/פוסהו לילד ליד קיר לבנים עם קערה ירוקה - זהה לז'אנר הגשת מזון שכבר נדחה כפילות בעבר (22/12)."
+  },
+  {
+    "video_id": "7724381667883765006",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7724381667883765006",
+    "found_at": "2026-12-29T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן שיתוף-תפילה גרידא ('Share it with a friend who could use this prayer') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7724327307191536935",
+    "asset": "acf",
+    "source_page": "pg_033",
+    "source_url": "https://www.tiktok.com/@savechildrenuk/video/7724327307191536935",
+    "found_at": "2026-12-29T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 267 שניות - מעל הסף המקסימלי (180 שניות)."
+  },
+  {
+    "video_id": "7724354371458206990",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7724354371458206990",
+    "found_at": "2026-12-29T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את עזה ('immense challenges for children and families in Gaza') - הקשר גיאוגרפי מפורש שאינו אפריקה."
+  },
+  {
+    "video_id": "7724287901713894689",
+    "asset": "acf",
+    "source_page": "pg_043",
+    "source_url": "https://www.tiktok.com/@plan.international/video/7724287901713894689",
+    "found_at": "2026-12-29T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "אנימציית טקסט מופקת לסיכום שנה ('Things we're leaving behind') - תוכן ציון-דרך ארגוני, לא תיעוד שטח."
   }
 ]
