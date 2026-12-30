@@ -22872,5 +22872,68 @@
     "found_at": "2026-12-29T00:20:00Z",
     "status": "rejected",
     "reject_reason": "אנימציית טקסט מופקת לסיכום שנה ('Things we're leaving behind') - תוכן ציון-דרך ארגוני, לא תיעוד שטח."
+  },
+  {
+    "video_id": "7724741175227190559",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7724741175227190559",
+    "found_at": "2026-12-30T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 242 שניות - מעל הסף המקסימלי (180 שניות); גם תוכן פרחי גינה חוץ (דליות)."
+  },
+  {
+    "video_id": "7724710169694702879",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7724710169694702879",
+    "found_at": "2026-12-30T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
+  },
+  {
+    "video_id": "7724670618146213140",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7724670618146213140",
+    "found_at": "2026-12-30T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת פוסהו/תבשיל לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר הגשת מזון שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7724551340516478228",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7724551340516478228",
+    "found_at": "2026-12-30T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "חלוקת פלחי אבטיח+בננה לילד ליד מבנה לבנים אדומות - זהה לז'אנר 'חלוקת פירות' שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7724677753777245446",
+    "asset": "acf",
+    "source_page": "pg_022",
+    "source_url": "https://www.tiktok.com/@raisechidrenshomeuganda/video/7724677753777245446",
+    "found_at": "2026-12-30T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן דואט/ריאקציה מופק לסיפור ילדה (מסך מפוצל, כרטיסי טקסט) - לא תיעוד שטח ראשוני, אלא פרשנות/שעתוק של תוכן אחר."
+  },
+  {
+    "video_id": "7724048858413649165",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7724048858413649165",
+    "found_at": "2026-12-30T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "כשל חילוץ קבוע של yt-dlp ('No video formats found') בשלושה ניסיונות רצופים (28/12, 29/12, 30/12) - הסרטון כנראה לא זמין עוד במקור."
+  },
+  {
+    "video_id": "7724586280704576782",
+    "asset": "acf",
+    "source_page": "pg_034",
+    "source_url": "https://www.tiktok.com/@unicef/video/7724586280704576782",
+    "found_at": "2026-12-30T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "סרטון סיכום-שנה ארגוני עם ילדים ממדינות שונות (אוקראינה, המזרח התיכון, אסיה) - לא תיעוד שטח ספציפי באפריקה."
   }
 ]
