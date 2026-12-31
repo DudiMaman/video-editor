@@ -22935,5 +22935,95 @@
     "found_at": "2026-12-30T00:20:00Z",
     "status": "rejected",
     "reject_reason": "סרטון סיכום-שנה ארגוני עם ילדים ממדינות שונות (אוקראינה, המזרח התיכון, אסיה) - לא תיעוד שטח ספציפי באפריקה."
+  },
+  {
+    "video_id": "7725116192033148191",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7725116192033148191",
+    "found_at": "2026-12-31T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן פרחי גינה חוץ (perennials, cottagegarden) + אזכור מותג PlantSnap - לא צמחי בית."
+  },
+  {
+    "video_id": "7725081503079697677",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7725081503079697677",
+    "found_at": "2026-12-31T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 197 שניות - מעל הסף המקסימלי (180 שניות); גם תוכן גינון ירקות חוץ."
+  },
+  {
+    "video_id": "7725221035439590686",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7725221035439590686",
+    "found_at": "2026-12-31T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון פרחים חוץ + קידום אפליקציית Seed to Spoon (#FlowerGardening #GardenPlanning) - לא צמחי בית."
+  },
+  {
+    "video_id": "7724885176072932622",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7724885176072932622",
+    "found_at": "2026-12-31T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון ירקות חוץ + קידום אפליקציית Seed to Spoon (#VegetableGardening #GrowYourOwnFood) - לא צמחי בית."
+  },
+  {
+    "video_id": "7725044172029234484",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7725044172029234484",
+    "found_at": "2026-12-31T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת פוסהו/תבשיל לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר הגשת מזון שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7725130275499281694",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7725130275499281694",
+    "found_at": "2026-12-31T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן תפילה דתי מפורש ('Please let us pray') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7725014071111634228",
+    "asset": "acf",
+    "source_page": "pg_027",
+    "source_url": "https://www.tiktok.com/@baptistnaturekitchen2/video/7725014071111634228",
+    "found_at": "2026-12-31T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 3 שניות - מתחת לסף המינימלי; גם כותרת הנדסת-מעורבות ('rewatch twice... follow and random comment') - ספאם."
+  },
+  {
+    "video_id": "7725185420610309390",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7725185420610309390",
+    "found_at": "2026-12-31T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה + תוכן דתי ('your generosity and prayers') + סיכום שנה (#2026InReview) - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7725228727679945997",
+    "asset": "acf",
+    "source_page": "pg_032",
+    "source_url": "https://www.tiktok.com/@savechildrenuk/video/7725228727679945997",
+    "found_at": "2026-12-31T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה ('Donate today. Link in bio') + מסגור סיכום-שנה כללי - לא תיעוד שטח ספציפי."
+  },
+  {
+    "video_id": "7725102565242735905",
+    "asset": "acf",
+    "source_page": "pg_036",
+    "source_url": "https://www.tiktok.com/@wfp/video/7725102565242735905",
+    "found_at": "2026-12-31T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את אפגניסטן ('families like Begom's in #Afghanistan') + תוכן אדבוקסי עם שגרירת רצון טוב מפורסמת - לא תיעוד שטח באפריקה."
   }
 ]
