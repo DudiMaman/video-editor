@@ -23025,5 +23025,86 @@
     "found_at": "2026-12-31T00:20:00Z",
     "status": "rejected",
     "reject_reason": "מזהה מפורשות את אפגניסטן ('families like Begom's in #Afghanistan') + תוכן אדבוקסי עם שגרירת רצון טוב מפורסמת - לא תיעוד שטח באפריקה."
+  },
+  {
+    "video_id": "7725484742405098766",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7725484742405098766",
+    "found_at": "2027-01-01T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 188 שניות - מעל הסף המקסימלי (180 שניות); גם תוכן גינון ירקות חוץ."
+  },
+  {
+    "video_id": "7725452329926888717",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7725452329926888717",
+    "found_at": "2027-01-01T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
+  },
+  {
+    "video_id": "7725543209899691278",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7725543209899691278",
+    "found_at": "2027-01-01T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון ירקות חוץ (#RaisedBedGardening #VegetableGardening #WeedControl) - לא צמחי בית."
+  },
+  {
+    "video_id": "7725502894065208582",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7725502894065208582",
+    "found_at": "2027-01-01T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת פוסהו/קאסווה ותבשיל לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר הגשת מזון שכבר אושר בעבר, כפילות."
+  },
+  {
+    "video_id": "7725405754714262805",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7725405754714262805",
+    "found_at": "2027-01-01T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 9 שניות - מתחת לסף המינימלי (10 שניות)."
+  },
+  {
+    "video_id": "7725596125385821454",
+    "asset": "acf",
+    "source_page": "pg_026",
+    "source_url": "https://www.tiktok.com/@compassioninternational/video/7725596125385821454",
+    "found_at": "2027-01-01T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "מזהה מפורשות את קולומביה ('this Colombian tradition') - הקשר גיאוגרפי מפורש שאינו אפריקה."
+  },
+  {
+    "video_id": "7725538220825464077",
+    "asset": "acf",
+    "source_page": "pg_028",
+    "source_url": "https://www.tiktok.com/@worldvisionusa/video/7725538220825464077",
+    "found_at": "2027-01-01T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה עם התאמה כספית + תוכן דתי ('share the love of Jesus') + קמפיין סוף-שנה - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7725580639356865810",
+    "asset": "acf",
+    "source_page": "pg_040",
+    "source_url": "https://www.tiktok.com/@childfundinternational/video/7725580639356865810",
+    "found_at": "2027-01-01T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "כרטיס 'Memories of 2026' שנוצר אוטומטית על ידי פיצ'ר הסיכום השנתי של טיקטוק - לא תוכן שטח מקורי."
+  },
+  {
+    "video_id": "7725462978585300246",
+    "asset": "acf",
+    "source_page": "pg_043",
+    "source_url": "https://www.tiktok.com/@plan.international/video/7725462978585300246",
+    "found_at": "2027-01-01T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
   }
 ]
