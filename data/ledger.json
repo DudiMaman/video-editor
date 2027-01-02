@@ -23106,5 +23106,77 @@
     "found_at": "2027-01-01T00:20:00Z",
     "status": "rejected",
     "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
+  },
+  {
+    "video_id": "7725854630101454093",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7725854630101454093",
+    "found_at": "2027-01-02T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "ללא זרם וידאו (פוסט תמונות/סליידשואו בלבד)."
+  },
+  {
+    "video_id": "7725823304082263326",
+    "asset": "sample",
+    "source_page": "pg_016",
+    "source_url": "https://www.tiktok.com/@plantsnap/video/7725823304082263326",
+    "found_at": "2027-01-02T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 252 שניות - מעל הסף המקסימלי (180 שניות)."
+  },
+  {
+    "video_id": "7725550565228334366",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7725550565228334366",
+    "found_at": "2027-01-02T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון ירקות/מזון חוץ (#VegetableGardening #GrowYourOwnFood #KitchenGarden) - לא צמחי בית."
+  },
+  {
+    "video_id": "7725590666771795214",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7725590666771795214",
+    "found_at": "2027-01-02T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 4 שניות - מתחת לסף המינימלי (10 שניות)."
+  },
+  {
+    "video_id": "7725580636127350029",
+    "asset": "sample",
+    "source_page": "pg_020",
+    "source_url": "https://www.tiktok.com/@seed2spoon/video/7725580636127350029",
+    "found_at": "2027-01-02T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "תוכן גינון ירקות חוץ + קידום אפליקציית Seed to Spoon (#VegetableGardening #GrowYourOwnFood) - לא צמחי בית."
+  },
+  {
+    "video_id": "7725886170680347924",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7725886170680347924",
+    "found_at": "2027-01-02T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "קריאה מפורשת לתרומה ('Link in bio to g...') - לא תיעוד שטח."
+  },
+  {
+    "video_id": "7725792553869561109",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7725792553869561109",
+    "found_at": "2027-01-02T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "משך 7 שניות - מתחת לסף המינימלי (10 שניות)."
+  },
+  {
+    "video_id": "7725783272524926228",
+    "asset": "acf",
+    "source_page": "pg_021",
+    "source_url": "https://www.tiktok.com/@gods__love_ministries/video/7725783272524926228",
+    "found_at": "2027-01-02T00:20:00Z",
+    "status": "rejected",
+    "reject_reason": "הגשת חלב+לחם לילדים בתור ליד מבנה לבנים אדומות - זהה לז'אנר 'הגשת חלב ולחם' שכבר אושר בעבר, כפילות."
   }
 ]
